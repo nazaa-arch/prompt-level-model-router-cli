@@ -1,0 +1,8 @@
+{"id": "p01", "prompt": "Halo, apa kabar?"}
+{"id": "p02", "prompt": "Define idempotency in one short sentence."}
+{"id": "p03", "prompt": "Terjemahkan ke bahasa Inggris: Rapat kita dipindahkan ke pukul 14.00 WIB."}
+{"id": "p04", "prompt": "Summarize the key differences between REST and GraphQL for a junior backend developer in 5 bullet points."}
+{"id": "p05", "prompt": "Write a Python function to parse ISO-8601 timestamps and convert them to Asia/Jakarta timezone with unit tests."}
+{"id": "p06", "prompt": "Perbaiki bug pada query SQL berikut yang menyebabkan duplicate rows saat LEFT JOIN, lalu jelaskan penyebabnya:\n```sql\nSELECT u.id, o.total FROM users u LEFT JOIN orders o ON u.id = o.user_id;\n```"}
+{"id": "p07", "prompt": "Design a multi-region event-driven payment ledger architecture. Compare strong consistency vs eventual consistency trade-offs step by step, analyze failure modes, and prove how idempotency keys prevent double-charging under network partitions."}
+{"id": "p08", "prompt": "Buktikan secara matematis kompleksitas waktu algoritma merge sort dengan recurrence relation T(n) = 2T(n/2) + O(n) langkah demi langkah, lalu evaluasi trade-off memori dibandingkan quicksort pada dataset besar."}

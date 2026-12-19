@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-level-model-router-cli"
+version = "0.1.0"
+description = "Lightweight prompt-level LLM router CLI and HTTP service with cost-savings analytics."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Muhammad Naza Firmansyah" }
+]
+keywords = ["llm", "router", "cli", "fastapi", "cost-optimization", "ai-ops"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+prompt-router = "prompt_router.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prompt_router*"]
