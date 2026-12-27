@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prompt-level-model-router-cli"
-version = "0.1.0"
+version = "1.0.0"
 description = "Lightweight prompt-level LLM router CLI and HTTP service with cost-savings analytics."
 readme = "README.md"
 license = { file = "LICENSE" }
